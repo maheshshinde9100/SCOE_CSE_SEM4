@@ -1,94 +1,222 @@
-<h1 align="center">Hi 👋, I'm Mahesh Shinde   <img src="/assets/stats.gif" width="50"></h1>
-<h3 align="center">A passionate Full Stack Web Developer from India</h3>
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="👋" width="35" /> Hi there, I'm Mahesh Shinde
 
-<a href="#" onclick="return false;">
-<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c83c004e-1370-4756-88e5-4071de797088/dgdq8br-09cc7ad6-a021-47a5-b0e0-917b12b0f7a7.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2M4M2MwMDRlLTEzNzAtNDc1Ni04OGU1LTQwNzFkZTc5NzA4OFwvZGdkcThici0wOWNjN2FkNi1hMDIxLTQ3YTUtYjBlMC05MTdiMTJiMGY3YTcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tqRMtE-b2QiI2nnefNxSDMJvZCcYqFmq2ccg_Xfzqb8" alt="MasterHead" style="max-width: 100%; height: auto;">
-</a>
-  <br/>
-<a href="#" onclick="return false;">
-  <img alt="GIF Example" src="/assets/CLine.gif">
-</a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=Mahesh%20Shinde&fontSize=70&fontAlign=50&fontAlignY=40&fontColor=fff&desc=Java%20Full%20Stack%20%7C%20Android%20Developer%20%7C%20Google%20Cloud%20%7C%20React%20Developer&descAlign=50&descAlignY=60&descSize=20&animation=fadeIn" />
+</div>
 
-<a href="#" onclick="return false;">
-  <img align="right" alt="coding" width="350" src="https://i.pinimg.com/originals/ce/69/4f/ce694f560636dffcf42ecf40d4f2f962.gif">
-<!-- <img align="right" alt="coding" width="250" height="250" src="https://camo.githubusercontent.com/417eb0441e2e632d497f8bccca6845a75f5974743a8ae1f8fbe64b794a0e53dc/68747470733a2f2f692e696d67666c69702e636f6d2f363565667a6f2e676966"> -->
-</a>
-
-### 🌟 About Me  
-🔭 I’m currently working on **Private Projects**  
-🌱 I’m currently learning **React, React-Native**  
-👨‍💻 All of my projects are available at [My Portfolio](https://shindemaheshportfolio.netlify.app/)  
-💬 Ask me about **Web Development | Android Development**  
-📫 Reach me at: **maheshshinde9100@gmail.com**  
-📄 Know about my experiences: [Resume](https://maheshshinde9100.hackerresume.io/cdbe784f-7325-4ca3-a047-9a2c4ec314cc)  
-⚡ Fun fact: **I think I'm Extrovert**  
-
-<br/><br/>
-<h3 align="center">Connect with me:</h3>
 <p align="center">
-<a href="https://linkedin.com/in/mahesh-shinde-0a666b23b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahesh-shinde-0a666b23b" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/22119667" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="22119667" height="30" width="40" /></a>
-<!-- <a href="https://kaggle.com/https://www.kaggle.com/mahesh9100" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/mahesh9100" height="30" width="40" /></a> -->
-<a href="https://instagram.com/mahi_shinde01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mahi_shinde01" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/maheshshinde9100" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="maheshshinde9100" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/coder-mahi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/coder-mahi/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://www.geeksforgeeks.org/user/coder_mahi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://www.geeksforgeeks.org/user/coder_mahi/" height="30" width="40" /></a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=700&lines=Java+Full+Stack+Developer+☕;Android+App+Developer+📱;Google+Cloud+Professional+☁️;React+Frontend+Specialist+⚛️;Silent+Coder+%7C+Creative+Thinker+🚀" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> 
-<a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/475631/android-color.svg" alt="android" width="40" height="40"/> </a> 
-<!-- <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>  -->
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> 
-<a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> 
-<!-- <a href="https://expressjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/330398/express.svg" alt="express" width="40" height="40"/> </a>   -->
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> 
-<!-- <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303658/nodejs-1-logo.svg" alt="nodejs" width="40" height="40"/> </a>  -->
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/373968/photoshop.svg" alt="photoshop" width="40" height="40"/> </a> 
-<a href="https://lightroom.adobe.com/" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/452145/adobe-lightroom.svg" alt="lightroom" width="40" height="40"/> </a> 
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-<!--<a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> -->
-<a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> 
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<!-- <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/508915/flask.svg" alt="flask" width="40" height="40"/> </a> -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=coder-mahi&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/coder-mahi?label=Followers&style=social" alt="GitHub followers" />
 </p>
 
-<!-- ![GIF Example](/assets/CLine.gif) -->
-<div align="center">
-    <img src="/assets/CLine.gif" alt="GIF Example">
-</div>
-<div align="center"> <img src="https://leetcode-stats.vercel.app/api?username=code-with-mahesh&theme=Dark" alt="code-with-mahi's LeetCode Stats"></div>
-<br/>
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=coder-mahi&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub Stats" /><br/>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-mahi&theme=dark&hide_border=false" alt="GitHub Streak Stats" /><br/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-mahi&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
-</div>
-<br/>
-<!-- <p align="left"> <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="coder-mahi" /> </p>  -->
+---
 
-<!-- ![SVG Example](/assets/github-snake.svg) -->
+## 🚀 About Me
+
+> *"Code is like humor. When you have to explain it, it's bad."* – Silent but passionate coder from India
+
+- 🎓 **B.Tech** in Computer Engineering from *Sanjivani College of Engineering, Kopargaon*
+- 💻 **Full Stack Developer** with expertise in modern web technologies
+- 🎨 **UI/UX Enthusiast** who believes in pixel-perfect designs
+- 🌟 **Silent Nature** but code speaks volumes
+- 🔥 Currently working on **Hotel Management Web App**
+- 📱 Planning to build **Programming Notes Android App**
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=coder-mahi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-mahi&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" alt="GitHub Streak" width="48%" />
+</p>
+
+---
+
+## 🛠️ Tech Arsenal
+
+<table align="center">
+<tr>
+    <th>Frontend</th>
+    <th>Backend</th>
+    <th>Database</th>
+    <th>Mobile</th>
+</tr>
+<tr>
+    <td align="center">
+        <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" /><br>
+        <img src="https://skillicons.dev/icons?i=figma" />
+    </td>
+    <td align="center">
+        <img src="https://skillicons.dev/icons?i=java,spring,hibernate" />
+    </td>
+    <td align="center">
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase" />
+    </td>
+    <td align="center">
+        <img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio" />
+    </td>
+</tr>
+</table>
+
+<p align="center">
+    <strong>Tools & Platforms:</strong><br>
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,gcp,firebase,postman,ps,linux" />
+</p>
+
+<p align="center">
+    <strong>Programming Languages:</strong><br>
+    <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-mahi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" alt="Top Languages" width="48%" />
+</p>
+
+<div align="center">
+  <img src="https://leetcode-stats.vercel.app/api?username=code-with-mahesh&theme=Dark" alt="LeetCode Stats" />
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=coder-mahi&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+</div>
+
+
+---
+
+## 🏆 Achievements & Badges
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=coder-mahi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
+</p>
+
+### 🎯 Professional Achievements
+- **🚀 4+ Internships** completed across Android, Web Development, and ML
+- **☁️ 28+ Google Cloud Badges** earned on Skill Boost
+- **🏅 Google Developer Program** - Kotlin and Cloud Certified
+- **📱 Campus Ambassador** at Skill Intern
+
+### 💻 Coding Profiles
+<p align="center">
+  <a href="https://leetcode.com/u/coder-mahi/" target="_blank">
+    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/maheshshinde9100" target="_blank">
+    <img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank" />
+  </a>
+  <a href="https://www.geeksforgeeks.org/user/coder_mahi/" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c" alt="GeeksforGeeks" />
+  </a>
+  <a href="https://stackoverflow.com/users/22119667" target="_blank">
+    <img src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" />
+  </a>
+  <a href="https://instagram.com/mahi_shinde01" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project | Tech Stack | Status | Links |
+|---------|------------|--------|-------|
+| **🌐 Portfolio Website** | React.js, Tailwind CSS | ✅ Live | [Demo](https://shindemaheshportfolio.netlify.app) |
+| **🎵 YouTube to MP3 App** | Java, Android | ✅ Complete | Private |
+| **📱 Student Mentoring App** | Android, Java, XML | ✅ Complete | Private |
+| **👥 Mentee Connect** | Spring Boot, React.js | 🔄 In Progress | Private |
+
+</div>
+
+---
+
+## 📈 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
+
+---
+
+## 🎵 Currently Vibing To
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=1DB954&center=true&vCenter=true&random=false&width=400&lines=♪+Now+Playing...+♪;🎧+Headlights+-+Alan+Walker+🎧;🎵+Electronic+%7C+Dance+🎵;✨+Feel+the+beat...+✨" alt="Now Playing" />
+</div>
+
+<div align="center" style="margin: 20px 0;">
+  <a href="https://open.spotify.com/track/7BhmwvCdQZNwuQXSHw5TzP" target="_blank">
+    <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=1DB954" alt="Listen on Spotify" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://open.spotify.com/track/7BhmwvCdQZNwuQXSHw5TzP" target="_blank">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e4cb6c3fbc91c26ef8e9c3f6" alt="Headlights - Alan Walker" width="250" style="border-radius:15px; box-shadow: 0 8px 32px rgba(29, 185, 84, 0.3);">
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=2000&color=FFFFFF&center=true&vCenter=true&random=false&width=600&lines=🎶+Click+above+to+experience+the+journey+🎶;🌟+Alan+Walker's+signature+electronic+vibes+🌟;💫+Perfect+coding+soundtrack+💫" alt="Music Description" />
+</div>
+
+<p align="center">
+  🎧 <em>The perfect soundtrack for late-night coding sessions</em> 🎧
+</p>
+
+---
+
+## 🚀 Deployment Status
+
 <div align="center">
   <a href="https://app.netlify.com/sites/insta-clone-by-mahesh-shinde/deploys">
     <img src="https://api.netlify.com/api/v1/badges/43a533e8-16e0-456b-b191-37f63b943feb/deploy-status" alt="Netlify Status"/>
   </a>
 </div>
-<br/>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/mahesh-shinde-0a666b23b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:maheshshinde9100@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://shindemaheshportfolio.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://maheshshinde9100.hackerresume.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="Resume" />
+  </a>
+</p>
+
+---
+
 <div align="center">
-  <img align="center" alt="coding" width="250" src="https://camo.githubusercontent.com/417eb0441e2e632d497f8bccca6845a75f5974743a8ae1f8fbe64b794a0e53dc/68747470733a2f2f692e696d67666c69702e636f6d2f363565667a6f2e676966">
-  <br>
-<p align="center"> <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="coder-mahi" /> </p> 
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=fff&animation=twinkling" width="100%" />
+</div>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=500&lines=⭐+Star+some+repositories+if+you+like+them!;🚀+Always+ready+for+new+challenges;💡+Let's+build+something+amazing+together!" alt="Footer Typing SVG" />
+</p>
+
+---
+
+<div align="center">
+  <sub>✨ Generated with ❤️ by Mahesh Shinde ✨</sub>
 </div>
